@@ -1795,3 +1795,136 @@ body>main>.hero:after{
 }
 body>main>.hero>.container{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
+
+
+/* === LunarMystery-inspired visual identity for Mafore Entertainment === */
+:root{
+ --bg:#0b0811;--bg-soft:#100b19;--card:rgba(25,17,35,.86);
+ --text:#f7efff;--muted:#b7a9c5;--accent:#e8c47b;
+ --purple:#a76bff;--pink:#f17acb;--blue:#d7a8ff;
+ --border:rgba(218,179,255,.17);--radius:22px;
+ --glow:0 0 42px rgba(173,91,255,.18);
+}
+html,body{background-color:#0b0811!important;color:var(--text)!important}
+body{
+ background:
+  radial-gradient(ellipse at 15% 5%,rgba(116,51,166,.25),transparent 35%),
+  radial-gradient(ellipse at 88% 25%,rgba(205,72,157,.13),transparent 32%),
+  linear-gradient(180deg,#0d0915,#09070e 70%)!important;
+ color:var(--text)!important;
+ font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;
+}
+::selection{background:#a76bff;color:#fff}
+a{transition:color .2s,background .2s,border-color .2s}
+header,.header,body>header{
+ background:rgba(12,7,19,.88)!important;
+ border-bottom:1px solid rgba(226,184,255,.2)!important;
+ box-shadow:0 12px 38px rgba(0,0,0,.32)!important;
+ -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+}
+header .nav,header .wrap.nav,.header .nav{
+ min-height:74px!important;gap:18px!important;
+}
+.brand-mark{
+ border-radius:50%!important;
+ background:radial-gradient(circle,#3c2454 0 46%,#120c1b 68%)!important;
+ color:#f6d58d!important;
+ border:1px solid rgba(241,204,125,.78)!important;
+ box-shadow:0 0 0 1px rgba(241,204,125,.22),0 0 22px rgba(212,157,255,.25)!important;
+ transform:none!important;
+}
+.brand-name,.brand-caption{color:inherit}
+.navlinks,.nav-links{
+ gap:7px!important;padding:7px 8px!important;
+ border:1px solid rgba(221,185,255,.16)!important;
+ border-radius:18px!important;background:rgba(255,255,255,.045)!important;
+ -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+}
+.navlinks a:not(.nav-cta):not(.nav-support),.nav-links a:not(.nav-cta):not(.nav-support){
+ min-height:38px;padding:8px 11px!important;border:1px solid transparent;
+ border-radius:11px!important;color:#e5d8ef!important;
+}
+.navlinks a:not(.nav-cta):hover,.navlinks a:not(.nav-cta).active,
+.nav-links a:not(.nav-cta):hover,.nav-links a:not(.nav-cta).active{
+ background:linear-gradient(115deg,rgba(167,107,255,.25),rgba(241,122,203,.18))!important;
+ border-color:rgba(218,170,255,.3)!important;color:#fff!important;
+}
+.nav-cta,.nav-support{
+ border:0!important;border-radius:12px!important;
+ background:linear-gradient(110deg,#a76bff,#f17acb)!important;
+ color:#160d20!important;font-weight:850!important;
+ box-shadow:0 6px 25px rgba(190,105,255,.27)!important;
+}
+.menu-btn,.menu-toggle{
+ border:1px solid rgba(224,183,255,.32)!important;
+ background:linear-gradient(145deg,rgba(167,107,255,.22),rgba(241,122,203,.12))!important;
+ color:#fff!important;border-radius:13px!important;
+}
+.hero{
+ background-color:#0b0811!important;
+ background-image:
+  linear-gradient(90deg,rgba(8,5,13,.83),rgba(12,7,18,.48) 48%,rgba(9,5,13,.14)),
+  linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.08) 36%,transparent 68%),
+  radial-gradient(ellipse at 70% 22%,rgba(238,179,255,.28),transparent 23%),
+  radial-gradient(ellipse at 68% 34%,rgba(143,80,183,.32),transparent 46%),
+  linear-gradient(135deg,#171020,#372347 48%,#100a19)!important;
+ background-position:center!important;background-size:cover!important;
+}
+.hero h1,.section-title,h1,h2,.project-info h3,.value-card h3{
+ color:#fff!important;text-shadow:0 2px 18px rgba(0,0,0,.24);
+}
+.hero h1 span,.accent{color:#e7c7f5!important}
+.eyebrow,.section-label,.section-kicker{color:#e8c47b!important}
+.hero-description,.hero-lead,.section-description,.section-intro{color:#d9cde3!important}
+.button,.btn,.nav-cta{
+ border-radius:12px!important;transition:transform .2s,box-shadow .2s,background .2s!important;
+}
+.button-primary,.btn-primary{
+ color:#160d20!important;background:linear-gradient(110deg,#c18aff,#f18acb)!important;
+ box-shadow:0 5px 22px rgba(190,105,255,.2);
+}
+.button-secondary,.btn-secondary{
+ color:#f4eaff!important;background:rgba(255,255,255,.045)!important;
+ border:1px solid rgba(218,179,255,.2)!important;
+}
+.button-blue{background:linear-gradient(110deg,#c18aff,#f18acb)!important;color:#160d20!important}
+.project-card,.value-card,.panel,.feature,.member,.faction,
+.about-visual,.contact-card,.contact-item,.engine-card,.engine-panel,
+.support-card,.news-card,.info-card,.stat-card,.download-card,.ip-card,
+.settings-card,.settings-panel,.community-card{
+ background:linear-gradient(145deg,rgba(35,24,49,.92),rgba(17,12,25,.92))!important;
+ border:1px solid rgba(218,179,255,.17)!important;
+ border-radius:20px!important;
+ box-shadow:0 0 32px rgba(173,91,255,.10)!important;
+}
+.project-card:hover,.value-card:hover,.feature:hover,.member:hover,.faction:hover{
+ border-color:rgba(241,122,203,.38)!important;
+ box-shadow:0 12px 38px rgba(0,0,0,.25),0 0 28px rgba(173,91,255,.12)!important;
+}
+.project-art,.about-visual{
+ background:
+  radial-gradient(circle at 70% 25%,rgba(167,107,255,.24),transparent 36%),
+  radial-gradient(circle at 25% 80%,rgba(241,122,203,.12),transparent 34%),
+  linear-gradient(145deg,#20182d,#100b19)!important;
+}
+.project-tag,.eyebrow{
+ border-color:rgba(232,196,123,.25)!important;
+}
+.text-link,.project-info .text-link{color:#e7b5f2!important}
+footer,.footer{
+ background:transparent!important;border-top:1px solid rgba(218,179,255,.17)!important;
+ color:#b7a9c5!important;
+}
+@media(max-width:800px){
+ header .navlinks,header .nav-links,.navlinks,.nav-links{
+  background:rgba(18,11,28,.98)!important;
+  border:1px solid rgba(221,185,255,.22)!important;
+  box-shadow:0 22px 50px rgba(0,0,0,.55)!important;
+ }
+ header .navlinks a:not(.nav-cta):not(.nav-support),
+ header .nav-links a:not(.nav-cta):not(.nav-support){
+  color:#fff!important;background:rgba(255,255,255,.045)!important;
+  border-radius:10px!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
