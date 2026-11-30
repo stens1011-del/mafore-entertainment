@@ -1692,3 +1692,20 @@ body{background:radial-gradient(ellipse at 15% 5%,rgba(116,51,166,.25),transpare
 }
 .footer-inner{justify-content:center}
 .footer .brand-mark{width:34px;height:34px}
+
+
+/* Compact logo-only footer and slightly smaller header */
+.footer{padding:12px 0}
+.footer-inner{justify-content:center}
+.footer-brand{gap:8px}
+.footer .brand-mark{width:30px;height:30px;font-size:17px}
+.footer .brand-name{font-size:9px}
+.footer .brand-caption{font-size:7px}
+.nav{min-height:58px}
+.nav-links a{font-size:11px}
+.nav-cta,.nav-support{padding:7px 10px;font-size:9px}
+.brand-mark{width:33px;height:33px}
+@media(max-width:980px){
+ .nav{min-height:58px}
+ .nav-links{top:58px}
+}
