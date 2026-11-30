@@ -1709,3 +1709,12 @@ body{background:radial-gradient(ellipse at 15% 5%,rgba(116,51,166,.25),transpare
  .nav{min-height:58px}
  .nav-links{top:58px}
 }
+
+
+/* Small homepage hero text lift and bottom-aligned footer on short pages */
+.hero-grid > div:first-child{position:relative;top:-8px}
+@media(max-width:780px){.hero-grid > div:first-child{top:-4px}}
+html,body{min-height:100%}
+body{min-height:100vh;display:flex;flex-direction:column}
+body > main{flex:1 0 auto}
+body > .footer{margin-top:auto;flex-shrink:0}
