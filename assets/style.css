@@ -1711,10 +1711,15 @@ body{background:radial-gradient(ellipse at 15% 5%,rgba(116,51,166,.25),transpare
 }
 
 
-/* Small homepage hero text lift and bottom-aligned footer on short pages */
-.hero-grid > div:first-child{position:relative;top:-8px}
-@media(max-width:780px){.hero-grid > div:first-child{top:-4px}}
+/* Homepage spacing and consistent footer placement on every page */
+.hero-grid > div:first-child{position:relative;top:-18px}
+@media(max-width:780px){.hero-grid > div:first-child{top:-10px}}
 html,body{min-height:100%}
 body{min-height:100vh;display:flex;flex-direction:column}
-body > main{flex:1 0 auto}
-body > .footer{margin-top:auto;flex-shrink:0}
+body > main{flex:1 0 auto;min-height:calc(100vh - 113px)}
+body > main > .section:first-child{padding-top:44px;padding-bottom:60px}
+body > .footer{margin-top:auto;flex:0 0 auto}
+@media(max-width:780px){
+ body > main{min-height:calc(100svh - 113px)}
+ body > main > .section:first-child{padding-top:34px;padding-bottom:48px}
+}
