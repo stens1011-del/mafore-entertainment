@@ -1928,3 +1928,65 @@ footer,.footer{
  }
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Ravlik animation recolored to match the homepage's purple-pink atmosphere */
+.ravlik-section .engine-visual{
+  border-color:rgba(218,179,255,.24);
+  background:
+    radial-gradient(ellipse at 68% 28%,rgba(238,179,255,.22),transparent 30%),
+    radial-gradient(ellipse at 28% 78%,rgba(143,80,183,.25),transparent 48%),
+    linear-gradient(145deg,rgba(35,22,49,.92),rgba(12,8,19,.94));
+  box-shadow:inset 0 0 70px rgba(173,91,255,.10),0 18px 55px rgba(0,0,0,.18);
+}
+.ravlik-section .engine-visual::before{
+  opacity:.22;
+  background-image:
+    radial-gradient(2px 2px at 20% 30%,#fff,transparent),
+    radial-gradient(1px 1px at 70% 20%,#f5d9ff,transparent),
+    radial-gradient(1px 1px at 83% 62%,#fff,transparent),
+    linear-gradient(rgba(218,179,255,.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(218,179,255,.08) 1px,transparent 1px);
+  background-size:260px 220px,190px 180px,300px 240px,32px 32px,32px 32px;
+}
+.ravlik-section .engine-orbit{border-color:rgba(215,168,255,.34)}
+.ravlik-section .engine-orbit::before,
+.ravlik-section .engine-orbit::after{border-color:rgba(241,122,203,.28)}
+.ravlik-section .engine-core{
+  border-color:rgba(218,179,255,.48);
+  background:linear-gradient(145deg,#39244e,#171020 72%);
+  box-shadow:0 0 70px rgba(173,91,255,.22),0 0 28px rgba(241,122,203,.10),inset 0 0 30px rgba(215,168,255,.08);
+}
+.ravlik-section .engine-core strong{
+  color:#f1d8ff;
+  text-shadow:0 0 28px rgba(215,168,255,.55);
+}
+.ravlik-section .engine-core span{color:#d5c1e4}
+.ravlik-section .engine-node{
+  background:#d7a8ff;
+  box-shadow:0 0 18px rgba(215,168,255,.9);
+}
+.ravlik-section .engine-node.n2{
+  background:#f17acb;
+  box-shadow:0 0 18px rgba(241,122,203,.9);
+}
+.ravlik-section .engine-node.n4{
+  background:#e8c47b;
+  box-shadow:0 0 16px rgba(232,196,123,.85);
+}
+.ravlik-section .engine-float-label{
+  border-color:rgba(218,179,255,.24);
+  background:rgba(18,11,28,.88);
+  color:#ead8f5;
+  box-shadow:0 8px 26px rgba(0,0,0,.2);
+  backdrop-filter:blur(12px);
+}
+.ravlik-section .ravlik-title .engine-word{
+  color:#d7a8ff;
+  text-shadow:0 0 45px rgba(173,91,255,.22);
+}
+.ravlik-section .ravlik-badge{
+  border-color:rgba(218,179,255,.22);
+  background:rgba(167,107,255,.09);
+  color:#ead8f5;
+}
