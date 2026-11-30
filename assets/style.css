@@ -1999,3 +1999,7 @@ footer,.footer{
 #vk_groups{width:100%;min-height:120px}
 .vk-fallback{margin-top:12px;color:var(--muted);font-size:13px}
 @media(max-width:600px){.news-actions{align-items:stretch}.news-actions .button{width:100%}.news-vk-embed{padding:12px}}
+
+
+/* Align the footer logo and wordmark to the left on every page */
+.footer-inner{justify-content:flex-start!important}
