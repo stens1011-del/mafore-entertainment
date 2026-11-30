@@ -1990,3 +1990,12 @@ footer,.footer{
   background:rgba(167,107,255,.09);
   color:#ead8f5;
 }
+
+
+/* News page: embedded VK community feed */
+.news-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.news-vk-embed{margin-top:28px;padding:22px;border:1px solid rgba(218,179,255,.2);border-radius:20px;background:linear-gradient(145deg,rgba(35,24,49,.92),rgba(17,12,25,.92));box-shadow:0 0 32px rgba(173,91,255,.10);overflow:hidden}
+.news-vk-embed[hidden]{display:none}
+#vk_groups{width:100%;min-height:120px}
+.vk-fallback{margin-top:12px;color:var(--muted);font-size:13px}
+@media(max-width:600px){.news-actions{align-items:stretch}.news-actions .button{width:100%}.news-vk-embed{padding:12px}}
