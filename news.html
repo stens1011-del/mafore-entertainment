@@ -1,2 +1,31 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090a0e"><meta name="description" content="Mafore Entertainment — творческое объединение, проекты и Ravlik Engine."><title>Новости — Mafore Entertainment</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head><body><div class="background-grid"></div><header class="header" id="header"><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">M</span><span><span class="brand-name">MAFORE</span><span class="brand-caption">Entertainment</span></span></a><nav class="nav-links" id="navLinks" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="news.html" class="active">Новости</a><a href="projects.html">Проекты</a><a href="ravlik.html">Ravlik Engine</a><a href="about.html">О Mafore</a><a href="contact.html">Контакты</a></nav><a class="nav-cta nav-support" href="support.html">Поддержать ♥</a><button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header><main><section class="section"><div class="container"><div class="section-label">Новости и обновления</div><h1 class="section-title">СЛЕДИ ЗА <span class="accent">MAFORE.</span></h1><p class="section-description">Публикации, анонсы и новости Mafore Entertainment выходят в официальном сообществе VK.</p><div style="margin-top:32px"><a class="button button-primary" href="https://vk.ru/mafore_entertainment" target="_blank" rel="noopener noreferrer">Открыть на сайте <span class="arrow">↗</span></a></div></div></section></main><footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html" aria-label="Mafore Entertainment — главная"><span class="brand-mark">M</span><span><span class="brand-name">MAFORE</span><span class="brand-caption">Entertainment</span></span></a></div></footer><script src="assets/script.js" defer></script></body></html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090a0e"><meta name="description" content="Mafore Entertainment — творческое объединение, проекты и Ravlik Engine."><title>Новости — Mafore Entertainment</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head><body><div class="background-grid"></div><header class="header" id="header"><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">M</span><span><span class="brand-name">MAFORE</span><span class="brand-caption">Entertainment</span></span></a><nav class="nav-links" id="navLinks" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="news.html" class="active">Новости</a><a href="projects.html">Проекты</a><a href="ravlik.html">Ravlik Engine</a><a href="about.html">О Mafore</a><a href="contact.html">Контакты</a></nav><a class="nav-cta nav-support" href="support.html">Поддержать ♥</a><button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header><main><section class="section"><div class="container"><div class="section-label">Новости и обновления</div><h1 class="section-title">СЛЕДИ ЗА <span class="accent">MAFORE.</span></h1><p class="section-description">Публикации, анонсы и новости Mafore Entertainment выходят в официальном сообществе VK.</p><div class="news-actions"><button class="button button-primary" type="button" id="toggleVkNews" aria-expanded="false" aria-controls="vkNewsEmbed">Показать новости на сайте <span class="arrow">↓</span></button><a class="button button-secondary" href="https://vk.ru/mafore_entertainment" target="_blank" rel="noopener noreferrer">Открыть в ВК <span class="arrow">↗</span></a></div><div class="news-vk-embed" id="vkNewsEmbed" hidden><div id="vk_groups"></div><p class="vk-fallback" id="vkFallback">Если лента не загрузилась, открой новости в сообществе VK.</p></div><script>
+(() => {
+  const toggle = document.getElementById('toggleVkNews');
+  const panel = document.getElementById('vkNewsEmbed');
+  if (!toggle || !panel) return;
+  let initialized = false;
+  toggle.addEventListener('click', () => {
+    const opening = panel.hidden;
+    panel.hidden = !opening;
+    toggle.setAttribute('aria-expanded', String(opening));
+    toggle.innerHTML = opening
+      ? 'Скрыть новости <span class="arrow">↑</span>'
+      : 'Показать новости на сайте <span class="arrow">↓</span>';
+    if (!opening || initialized) return;
+    initialized = true;
+    const script = document.createElement('script');
+    script.src = 'https://vk.com/js/api/openapi.js?169';
+    script.async = true;
+    script.onload = () => {
+      if (window.VK?.Widgets?.Group) {
+        try {
+          VK.Widgets.Group('vk_groups', {mode:4,wide:1,width:'auto',height:500,color1:'191122',color2:'f7efff',color3:'a76bff'}, 241007421);
+          document.getElementById('vkFallback')?.remove();
+        } catch (e) {}
+      }
+    };
+    document.head.appendChild(script);
+  });
+})();
+</script></div></section></main><footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html" aria-label="Mafore Entertainment — главная"><span class="brand-mark">M</span><span><span class="brand-name">MAFORE</span><span class="brand-caption">Entertainment</span></span></a></div></footer><script src="assets/script.js" defer></script></body></html>
