@@ -2003,3 +2003,61 @@ footer,.footer{
 
 /* Align the footer logo and wordmark to the left on every page */
 .footer-inner{justify-content:flex-start!important}
+
+
+/* Projects page: stack both project cards cleanly on mobile */
+@media(max-width:700px){
+  body>main>.projects{padding:34px 0 48px}
+  body>main>.projects>.container{width:calc(100% - 32px)}
+  body>main>.projects .heading-row{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:20px;
+    margin-bottom:28px;
+  }
+  body>main>.projects .heading-row> a{align-self:flex-start;max-width:100%}
+  body>main>.projects .section-title{
+    font-size:clamp(25px,7vw,36px);
+    letter-spacing:-1.2px;
+    overflow-wrap:anywhere;
+  }
+  body>main>.projects .section-description{font-size:13px;line-height:1.75}
+  body>main>.projects .projects-grid{
+    grid-template-columns:minmax(0,1fr);
+    gap:18px;
+    width:100%;
+  }
+  body>main>.projects .project-card{width:100%;min-width:0}
+  body>main>.projects .project-art{
+    min-height:190px;
+    aspect-ratio:16/9;
+  }
+  body>main>.projects .project-topline{
+    top:10px;left:10px;right:10px;
+    flex-wrap:wrap;
+    justify-content:flex-start;
+    gap:6px;
+  }
+  body>main>.projects .project-tag{
+    max-width:100%;
+    padding:6px 8px;
+    font-size:8px;
+    overflow-wrap:anywhere;
+  }
+  body>main>.projects .project-wordmark{
+    max-width:100%;
+    padding:18px 12px;
+    font-size:clamp(27px,8vw,42px);
+    letter-spacing:-1.8px;
+    overflow-wrap:anywhere;
+  }
+  body>main>.projects .project-info{padding:20px}
+  body>main>.projects .project-info h3{font-size:18px}
+  body>main>.projects .project-info p{font-size:12px;line-height:1.8}
+}
+@media(max-width:380px){
+  body>main>.projects>.container{width:calc(100% - 24px)}
+  body>main>.projects .project-art{min-height:165px}
+  body>main>.projects .project-info{padding:17px}
+}
