@@ -1635,7 +1635,7 @@
 
 
 /* LunarMystery-inspired visual theme */
-:root{--bg:#0b0811;--bg-soft:#130d1c;--card:rgba(25,17,35,.88);--text:#f7efff;--muted:#b7a9c5;--accent:#c18aff;--purple:#a76bff;--blue:#f17acb;--border:rgba(218,179,255,.17);--radius:22px;--glow:0 0 42px rgba(173,91,255,.18)}
+:root{--bg:#0b0811;--bg-soft:#130d1c;--card:rgba(25,17,35,.88);--text:#f7efff;--muted:#b7a9c5;--accent:#c18aff;--purple:#a76bff;--blue:#f17acb;--pink:#f17acb;--border:rgba(218,179,255,.17);--radius:22px;--glow:0 0 42px rgba(173,91,255,.18)}
 body{background:radial-gradient(ellipse at 15% 5%,rgba(116,51,166,.25),transparent 35%),radial-gradient(ellipse at 88% 25%,rgba(205,72,157,.13),transparent 32%),linear-gradient(180deg,#0d0915,#09070e 70%);color:var(--text)}
 ::selection{background:#d7a8ff;color:#160d20}
 .background-grid{opacity:.22;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#f5d9ff,transparent),radial-gradient(1px 1px at 83% 62%,#fff,transparent);background-size:260px 220px,190px 180px,300px 240px;mask-image:none}
